@@ -1,0 +1,1 @@
+# KupuMate NZ - Privacy Policy
